@@ -1,0 +1,3 @@
+import {
+  "EstellaDB/iiif-credit" @iiif_credit,
+} for "test"
