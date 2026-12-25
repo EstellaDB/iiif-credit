@@ -1,0 +1,68 @@
+// Generated file, DON'T EDIT IT
+package "EstellaDB/iiif-credit"
+
+import {
+  "moonbitlang/core/json",
+}
+
+// Values
+pub fn inspect_json(String) -> Proof
+
+pub fn inspect_json_report(String) -> String
+
+pub fn inspect_manifest(@json.Json) -> Proof
+
+// Errors
+
+// Types and methods
+#derive(@json.ToJson)
+pub struct Claim {
+  level : String
+  path : String
+  property : String
+  raw : @json.Json
+}
+
+#derive(@json.ToJson)
+pub struct Credit {
+  manifest_id : String
+  manifest_label : @json.Json
+  canvas_id : String
+  canvas_index : Int32
+  canvas_label : @json.Json
+  annotation_id : String
+  body_path : String
+  image_path : String
+  body_resource_id : String?
+  source_selector : @json.Json
+  image_id : String
+  image_label : @json.Json
+  image_service_ids : Array[String]
+  image_services : Array[ImageServiceRef]
+  target : @json.Json
+  choice_group : String?
+  claims : Array[Claim]
+  rights_status : String
+  image_rights_declared : Bool
+}
+
+#derive(@json.ToJson)
+pub struct ImageServiceRef {
+  id : String
+  kind : String
+  path : String
+  profile : @json.Json
+  profile_path : String?
+}
+
+#derive(@json.ToJson)
+pub struct Proof {
+  status : String
+  canvases : Array[String]
+  credits : Array[Credit]
+  warnings : Array[String]
+}
+
+// Type aliases
+
+// Traits

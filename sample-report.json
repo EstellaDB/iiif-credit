@@ -1,0 +1,133 @@
+{
+  "status": "inspected",
+  "canvases": [
+    "https://example.invalid/canvas-2",
+    "https://example.invalid/canvas-1"
+  ],
+  "credits": [
+    {
+      "manifest_id": "https://example.invalid/manifest",
+      "manifest_label": {
+        "en": [
+          "Example"
+        ]
+      },
+      "canvas_id": "https://example.invalid/canvas-2",
+      "canvas_index": 0,
+      "canvas_label": null,
+      "annotation_id": "https://example.invalid/annotation-2",
+      "body_path": "/items/0/items/0/items/0/body",
+      "image_path": "/items/0/items/0/items/0/body",
+      "source_selector": null,
+      "image_id": "https://example.invalid/image-2.jpg",
+      "image_label": null,
+      "image_service_ids": [],
+      "image_services": [],
+      "target": "https://example.invalid/canvas-2",
+      "claims": [
+        {
+          "level": "manifest",
+          "path": "/rights",
+          "property": "rights",
+          "raw": "http://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "level": "manifest",
+          "path": "/requiredStatement",
+          "property": "requiredStatement",
+          "raw": {
+            "label": {
+              "en": [
+                "Credit"
+              ]
+            },
+            "value": {
+              "en": [
+                "<p>Source <b>untrusted</b></p>"
+              ]
+            }
+          }
+        },
+        {
+          "level": "canvas",
+          "path": "/items/0/rights",
+          "property": "rights",
+          "raw": "http://rightsstatements.org/vocab/InC/1.0/"
+        },
+        {
+          "level": "image",
+          "path": "/items/0/items/0/items/0/body/rights",
+          "property": "rights",
+          "raw": "http://rightsstatements.org/vocab/InC/1.0/"
+        },
+        {
+          "level": "image",
+          "path": "/items/0/items/0/items/0/body/requiredStatement",
+          "property": "requiredStatement",
+          "raw": {
+            "label": {
+              "en": [
+                "Credit"
+              ]
+            },
+            "value": {
+              "en": [
+                "Image credit"
+              ]
+            }
+          }
+        }
+      ],
+      "rights_status": "declared_review_required",
+      "image_rights_declared": true
+    },
+    {
+      "manifest_id": "https://example.invalid/manifest",
+      "manifest_label": {
+        "en": [
+          "Example"
+        ]
+      },
+      "canvas_id": "https://example.invalid/canvas-1",
+      "canvas_index": 1,
+      "canvas_label": null,
+      "annotation_id": "https://example.invalid/annotation-1",
+      "body_path": "/items/1/items/0/items/0/body",
+      "image_path": "/items/1/items/0/items/0/body",
+      "source_selector": null,
+      "image_id": "https://example.invalid/image-1.jpg",
+      "image_label": null,
+      "image_service_ids": [],
+      "image_services": [],
+      "target": "https://example.invalid/canvas-1",
+      "claims": [
+        {
+          "level": "manifest",
+          "path": "/rights",
+          "property": "rights",
+          "raw": "http://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "level": "manifest",
+          "path": "/requiredStatement",
+          "property": "requiredStatement",
+          "raw": {
+            "label": {
+              "en": [
+                "Credit"
+              ]
+            },
+            "value": {
+              "en": [
+                "<p>Source <b>untrusted</b></p>"
+              ]
+            }
+          }
+        }
+      ],
+      "rights_status": "declared_review_required",
+      "image_rights_declared": false
+    }
+  ],
+  "warnings": []
+}
