@@ -1,0 +1,7 @@
+import {
+  "EstellaDB/iiif-credit" @credit_proof,
+  "moonbitlang/core/json",
+  "moonbitlang/core/env",
+}
+
+pkgtype(kind: "executable")
